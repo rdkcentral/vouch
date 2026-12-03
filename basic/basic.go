@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/xmidt-org/vouch/events"
+	"github.com/rdkcentral/vouch/events"
 )
 
 const (

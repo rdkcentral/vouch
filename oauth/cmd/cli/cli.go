@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xmidt-org/vouch/events"
-	"github.com/xmidt-org/vouch/oauth"
+	"github.com/rdkcentral/vouch/events"
+	"github.com/rdkcentral/vouch/oauth"
 )
 
 func main() {

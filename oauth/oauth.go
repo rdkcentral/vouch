@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/xmidt-org/vouch/events"
+	"github.com/rdkcentral/vouch/events"
 	"golang.org/x/oauth2"
 	"golang.org/x/oauth2/clientcredentials"
 )

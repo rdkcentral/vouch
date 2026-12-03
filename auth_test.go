@@ -9,9 +9,9 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/xmidt-org/vouch/basic"
-	"github.com/xmidt-org/vouch/events"
-	"github.com/xmidt-org/vouch/oauth"
+	"github.com/rdkcentral/vouch/basic"
+	"github.com/rdkcentral/vouch/events"
+	"github.com/rdkcentral/vouch/oauth"
 )
 
 func TestVouch_New(t *testing.T) {

@@ -6,9 +6,9 @@ package vouch
 import (
 	"sort"
 
-	"github.com/xmidt-org/vouch/basic"
-	"github.com/xmidt-org/vouch/events"
-	"github.com/xmidt-org/vouch/oauth"
+	"github.com/rdkcentral/vouch/basic"
+	"github.com/rdkcentral/vouch/events"
+	"github.com/rdkcentral/vouch/oauth"
 )
 
 type optFuncErr func(*Vouch) error
