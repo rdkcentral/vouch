@@ -8,9 +8,9 @@ import (
 	"net/http"
 	"testing"
 
+	"github.com/rdkcentral/vouch/events"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/vouch/events"
 )
 
 func TestNew(t *testing.T) {

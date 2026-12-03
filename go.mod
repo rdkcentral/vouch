@@ -1,4 +1,4 @@
-module github.com/xmidt-org/vouch
+module github.com/rdkcentral/vouch
 
 go 1.26.0
 
