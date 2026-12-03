@@ -8,10 +8,10 @@ import (
 	"net/http"
 	"time"
 
+	"github.com/rdkcentral/eventor"
 	"github.com/rdkcentral/vouch/basic"
 	"github.com/rdkcentral/vouch/events"
 	"github.com/rdkcentral/vouch/oauth"
-	"github.com/xmidt-org/eventor"
 )
 
 // Config is the configuration for the Vouch authentication system. It contains
